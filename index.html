@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matt's Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Translucent Icons</title>
+    <style>
+        .section {
+            position: relative;
+            padding: 50px;
+            text-align: center;
+            margin: 20px;
+            border-radius: 5px;
+        }
+        .icon {
+            font-size: 100px;
+            color: rgba(0, 0, 0, 0.1); 
+            position: absolute; 
+            top: 50%; 
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+        }
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+  <h1>Welcome to My Page?</h1>
+<p>This is where I share my thoughts.</p>
+  <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="section" id="about">
+      <i class="fas fa-user icon"></i> 
+      <h2>About Me</h2>
+        <p>Hello and welcome.</p>
+        <p>My name is Matt and this web page is dedicated to my coding journey. Join me in this new adventure that I am partaking in. I hope you enjoy the ride as much as I am. </p>
+    </div>
+
+    <div style="display: flex; justify-content: center; align-items: center; height: 300px;">
+      <img src="images/my-photo.jpeg" alt="Photo of me">
+    </div>
+
+    <div class="section" id="projects">
+      <i class="fas fa-home icon"></i>
+        <h2>Projects</h2>
+        <ul>
+            <ul>Devfolio – Personal Portfolio Website</ul>
+            <ul>UIverse – Component Library</ul>
+            <ul>Weatherly – Real-Time Weather Dashboard</ul>
+            <ul>MovieScope</ul>
+        </ul>
+    </div>
+
+    <div class="section" id="contact">
+      <i class="fas fa-envelope icon"></i>
+        <h2>Contact</h2>
+         <p>Matthew Rhein</p>
+        <p>(908) 494-4978</p>
+        <p>Mgrhein@gmail.com</p>
+    </div>
+
+    
+</body>
+</html>
+
+
+
+<div class="card">
+<img src="https://img.icons8.com/?size=160&id=YYiAe7tQcbSb&format=png">
+  <h2>Matthew Rhein</h2>
+  <p>Frontend Developer</p>
+  <p>Passionate about creating clean, user-friendly interfaces.</p>
+  <a href="https://github.com/mgrhein" class="profile-button">View Profile</a>
+</div>
